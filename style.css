@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #fff0f5; /* nền hồng pastel nhẹ */
+  color: #3f3f46;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(236, 72, 153, 0.15); /* bóng đổ hồng nhạt */
+  display: flex;
+  gap: 40px;
+}
+
+/* Cột trái */
+.sidebar {
+  flex: 1;
+  border-right: 2px solid #fbcfe8;
+  padding-right: 30px;
+}
+
+/* Cột phải */
+.main-content {
+  flex: 2;
+  padding-left: 30px;
+}
+
+/* Tiêu đề tên */
+h1 {
+  font-weight: 700;
+  font-size: 2.6rem;
+  color: #be185d;
+  margin-bottom: 10px;
+}
+
+/* Tiêu đề các phần */
+h2 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #ec4899;
+  border-bottom: 3px solid #f472b6;
+  padding-bottom: 6px;
+  margin-top: 35px;
+  margin-bottom: 15px;
+}
+
+/* Danh sách */
+ul {
+  margin-left: 20px;
+  padding-left: 0;
+}
+
+/* Thông tin cá nhân */
+.info-item {
+  margin-bottom: 8px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .sidebar {
+    border-right: none;
+    padding-right: 0;
+    padding-bottom: 20px;
+  }
+  .main-content {
+    padding-left: 0;
+  
+.avatar {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #ec4899;
+  margin-bottom: 20px;
+
+}
